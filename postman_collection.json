@@ -1,0 +1,126 @@
+{
+  "info": {
+    "name": "HotelOfferOrchestrator",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get Hotels (no filter)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/api/hotels?city=delhi",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "api",
+            "hotels"
+          ],
+          "query": [
+            {
+              "key": "city",
+              "value": "delhi"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Hotels (price filter)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/api/hotels?city=delhi&minPrice=5000&maxPrice=6000",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "api",
+            "hotels"
+          ],
+          "query": [
+            {
+              "key": "city",
+              "value": "delhi"
+            },
+            {
+              "key": "minPrice",
+              "value": "5000"
+            },
+            {
+              "key": "maxPrice",
+              "value": "6000"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "City with no results",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/api/hotels?city=agra",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "api",
+            "hotels"
+          ],
+          "query": [
+            {
+              "key": "city",
+              "value": "agra"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Supplier A (mock)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/supplierA/hotels?city=delhi",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "supplierA",
+            "hotels"
+          ],
+          "query": [
+            {
+              "key": "city",
+              "value": "delhi"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Supplier B (mock)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/supplierB/hotels?city=delhi",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "supplierB",
+            "hotels"
+          ],
+          "query": [
+            {
+              "key": "city",
+              "value": "delhi"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
